@@ -33,6 +33,30 @@ totalSupply: 48999156520373530
 
 控制台中的命令均可以通过 `peth --cmd` 通过命令行调用。
 
+可通过 `help` 命令查看命令帮助。
+```
+peth > help
+
+Documented commands (type help <topic>):
+========================================
+4byte             contract         estimate_gas  name       safe      tx_replay
+abi4byte          debank           eth_call      open       send_tx   txs      
+abi_decode        debug            exit          oracle     sender    url      
+abi_encode        decompile        factory       owner      sh        verify   
+address           deth             graph         pair       signer    view     
+aes               diff             help          price      status  
+aml               diffasm          idm           proxy      storage 
+call              disasm           int           proxy_all  time    
+chain             download_json    ipython       py         timelock
+common_addresses  download_source  keccak256     rpc_call   tx      
+config            erc20            log           run        tx_raw  
+
+peth > help erc20
+
+        erc20 <address> : print ERC20 information.
+        erc20 <address> <function> <args> : call ERC20 function.
+```
+
 ## 脚本
 
 通过脚本使用 peth python 库，示例：
